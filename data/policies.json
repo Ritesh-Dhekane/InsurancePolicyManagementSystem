@@ -2,13 +2,13 @@
   {
     "id": 1,
     "holder": "Ritesh",
-    "premium": 999.0,
+    "premium": 9000.0,
     "type": "Life Policy"
   },
   {
     "id": 2,
-    "holder": "Amit",
-    "premium": 888.0,
+    "holder": "jessica",
+    "premium": 10000.0,
     "type": "Health Policy"
   }
 ]
