@@ -1,5 +1,5 @@
-To compile 
-javac -d out src/com/insurance/**/*.java
+To compile
+javac -d out $(find src -name "*.java")
 
 To run 
 java -cp out com.insurance.Main
