@@ -1,0 +1,5 @@
+To compile 
+javac -d out src/com/insurance/**/*.java
+
+To run 
+java -cp out com.insurance.Main
